@@ -1,0 +1,29 @@
+Source-Family Class Distribution Review
+
+Method:
+Alphabetic filename-prefix grouping after normalization.
+Annotation counts were aggregated by source family and split.
+Only families with at least three images were displayed.
+
+Findings:
+- Class distributions vary substantially between source families.
+- Several source families have no validation images, including
+  JTBC, KT, KTAL, Qoo and Spotify.
+- Some source families have very few images, limiting
+  source-specific evaluation.
+- QR-code annotations are concentrated in training.
+- The overall dataset has 15 QR-code training annotations,
+  zero validation annotations and two test annotations.
+- Recognizable source families occur across multiple splits.
+
+Interpretation:
+The existing split does not provide consistent validation
+coverage across source families.
+Class imbalance and source overlap may affect evaluation.
+Filename prefixes are heuristic identifiers and do not prove
+website or browsing-session provenance.
+
+Recommendation:
+Investigate source grouping and class coverage before creating
+a source-held-out evaluation split.
+Do not delete, duplicate or move samples merely to balance counts.

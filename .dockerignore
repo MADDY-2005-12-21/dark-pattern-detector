@@ -1,0 +1,16 @@
+.git
+**/.venv
+**/.venv*
+**/venv
+**/__pycache__
+**/.pytest_cache
+**/*.pyc
+**/*.log
+dashboard/node_modules
+dashboard/dist
+extension/node_modules
+ml/dataset-source
+ml/dataset-b4e2
+ml/runs
+ml/orientation_eval
+runs

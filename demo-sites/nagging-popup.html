@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Nagging popup (expected: suspicious)</title><link rel="stylesheet" href="demo.css"></head>
+<body><header>DemoShop &middot; Nagging popup (expected: suspicious)</header><main>
+<h2>Fashion Store</h2><p>Browse our new arrivals.</p>
+<div id="pop" role="dialog" style="display:none;position:fixed;top:120px;left:30%;width:520px;height:300px;background:#fff;border:2px solid #333;z-index:9999;padding:20px;box-shadow:0 0 0 9999px #0008">
+ <span id="x" aria-label="close" style="position:absolute;top:4px;right:4px;font-size:8px;color:#ddd;background:#fff;width:8px;height:8px;line-height:8px">×</span>
+ <h3>Get 10% off your first order!</h3><p>Join our list for exclusive deals.</p><button>Yes, give me 10% off</button>
+ <p><a href="#" onclick="document.getElementById('pop').style.display='none';return false">No thanks, I don't want to save money</a></p></div>
+<script>setTimeout(()=>{document.getElementById("pop").style.display="block"},3000)</script>
+</main></body></html>

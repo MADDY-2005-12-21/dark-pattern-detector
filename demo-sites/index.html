@@ -1,0 +1,5 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Demo sites</title><link rel="stylesheet" href="demo.css"></head>
+<body><header>Dark Pattern Detector &middot; controlled demo pages</header><main>
+<p>Each page has a known behaviour. Serve with <code>python -m http.server 8080</code> from this folder.</p>
+<ul id="l"></ul><script>fetch("ground_truth.json").then(r=>r.json()).then(g=>{document.getElementById("l").innerHTML=g.scenarios.map(s=>`<li><a href="${s.pages[0]}">${s.id}</a> &mdash; expected <b>${s.expected}</b></li>`).join("")})</script>
+</main></body></html>

@@ -1,0 +1,117 @@
+{
+  "note": "Expected verdicts are defined by the documented rules in docs/architecture.md and the behaviour built into each demo page. They are a verification set, not an independent benchmark.",
+  "scenarios": [
+    {
+      "id": "normal-timer",
+      "pages": [
+        "normal-timer.html"
+      ],
+      "category": "fake_urgency_timer",
+      "expected": "normal",
+      "monitor_seconds": 55
+    },
+    {
+      "id": "fake-reset-timer",
+      "pages": [
+        "fake-reset-timer.html"
+      ],
+      "category": "fake_urgency_timer",
+      "expected": "strong_evidence",
+      "monitor_seconds": 55
+    },
+    {
+      "id": "expired-persistent-offer",
+      "pages": [
+        "expired-persistent-offer.html"
+      ],
+      "category": "fake_urgency_timer",
+      "expected": "suspicious",
+      "monitor_seconds": 40
+    },
+    {
+      "id": "hidden-charge",
+      "pages": [
+        "hidden-charge-product.html",
+        "hidden-charge-checkout.html"
+      ],
+      "category": "hidden_cost",
+      "expected": "strong_evidence",
+      "monitor_seconds": 6
+    },
+    {
+      "id": "preselected-addon",
+      "pages": [
+        "preselected-addon.html"
+      ],
+      "category": "cart_manipulation",
+      "expected": "suspicious",
+      "monitor_seconds": 6
+    },
+    {
+      "id": "misleading-subscription",
+      "pages": [
+        "misleading-subscription.html"
+      ],
+      "category": "subscription_trap",
+      "expected": "strong_evidence",
+      "monitor_seconds": 6
+    },
+    {
+      "id": "nagging-popup",
+      "pages": [
+        "nagging-popup.html"
+      ],
+      "category": "suspicious_popup",
+      "expected": "suspicious",
+      "monitor_seconds": 8
+    },
+    {
+      "id": "control-subscription-clear",
+      "pages": [
+        "control-subscription-clear.html"
+      ],
+      "category": "subscription_trap",
+      "expected": "normal",
+      "monitor_seconds": 6
+    },
+    {
+      "id": "control-cart-clean",
+      "pages": [
+        "control-cart-clean.html"
+      ],
+      "category": "cart_manipulation",
+      "expected": "normal",
+      "monitor_seconds": 6
+    },
+    {
+      "id": "control-fee-disclosed",
+      "pages": [
+        "control-fee-product.html",
+        "control-fee-checkout.html"
+      ],
+      "category": "hidden_cost",
+      "expected": "normal",
+      "monitor_seconds": 6
+    },
+    {
+      "id": "reload-restart-timer",
+      "pages": [
+        "reload-restart-timer.html"
+      ],
+      "category": "fake_urgency_timer",
+      "expected": "strong_evidence",
+      "monitor_seconds": 14,
+      "reloads": 2
+    },
+    {
+      "id": "reload-persistent-timer",
+      "pages": [
+        "reload-persistent-timer.html"
+      ],
+      "category": "fake_urgency_timer",
+      "expected": "normal",
+      "monitor_seconds": 14,
+      "reloads": 2
+    }
+  ]
+}

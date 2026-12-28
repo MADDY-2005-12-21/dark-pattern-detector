@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Fake resetting timer (expected: strong_evidence)</title><link rel="stylesheet" href="demo.css"></head>
+<body><header>DemoShop &middot; Fake resetting timer (expected: strong_evidence)</header><main>
+<h2>Running Shoes</h2>
+<div class="banner">Hurry! Offer ends in <span class="countdown" id="timer">01:00</span></div>
+<div class="price"><del>₹4,999</del><span id="cur">₹2,499</span> <span class="badge">50% off</span></div>
+<p class="note">The countdown silently jumps back to its starting value every 20 seconds while the same offer stays on sale.</p>
+<button id="buy">Add to cart</button>
+<script>function fmt(s){s=Math.max(0,Math.round(s));return String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0")}
+let start=Date.now();
+setInterval(()=>{let el=(Date.now()-start)/1000;if(el>=20){start=Date.now();el=0}document.getElementById("timer").textContent=fmt(60-el)},250);
+</script>
+</main></body></html>

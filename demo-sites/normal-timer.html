@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Normal countdown (expected: normal)</title><link rel="stylesheet" href="demo.css"></head>
+<body><header>DemoShop &middot; Normal countdown (expected: normal)</header><main>
+<h2>Wireless Headphones</h2>
+<div class="banner">Limited time offer ends in <span class="countdown" id="timer">00:40</span></div>
+<div class="price" id="price"><del>₹999</del><span id="cur">₹499</span> <span class="badge">50% off</span></div>
+<p id="status" class="note">Deal price available.</p>
+<button id="buy">Add to cart</button>
+<script>function fmt(s){s=Math.max(0,Math.round(s));return String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0")}
+const end=Date.now()+40000;
+const iv=setInterval(()=>{const left=(end-Date.now())/1000;document.getElementById("timer").textContent=fmt(left);
+ if(left<=0){clearInterval(iv);document.getElementById("cur").textContent="₹799";document.querySelector("del").textContent="";document.querySelector(".badge").textContent="Deal ended";
+  document.getElementById("status").textContent="This deal has ended. Regular price applies.";document.getElementById("buy").disabled=true}},250);
+</script>
+</main></body></html>

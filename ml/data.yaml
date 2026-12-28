@@ -1,0 +1,18 @@
+# Ultralytics dataset config.
+# NOTE: the released dataset is one Roboflow export (B4E2_DarkPatterns_Dataset.v2i.yolov12.zip, ~187 MB, stored with
+# Git LFS - a plain `git clone` gives a 134-byte pointer file; use `git lfs pull` or download it from GitHub).
+# Roboflow exports ship their own data.yaml (usually train/valid/test folders). Prefer that file, and use this
+# one only as a template. Its label name for the input class is 'Input Bar' in the README: keep class ORDER from
+# the dataset's own data.yaml, whatever the names are called. Edit `path` to where you extracted the released dataset
+# (https://github.com/B4E2/B4E2-DarkPattern-YOLO-DataSet). Check the dataset's own data.yaml for the
+# exact class order and folder names, then make this file match it.
+path: ./dataset            # <- dataset root (NOT included in this repository)
+train: images/train
+val: images/val
+test: images/test          # remove this line if the dataset has no test split (then create one: split_by_website.py)
+names:
+  0: button
+  1: checkbox
+  2: input_field
+  3: popup
+  4: qr_code

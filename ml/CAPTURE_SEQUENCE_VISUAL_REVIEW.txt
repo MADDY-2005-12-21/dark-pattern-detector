@@ -1,0 +1,53 @@
+Capture Sequence Visual Review
+
+Purpose:
+Visually inspect KakaoTalk capture-identifier groups that
+occur across train, validation and test splits.
+
+1. 20250918_140419582
+Images: 30 (25 train, 4 validation, 1 test)
+Assessment:
+Mixed shopping-related pages, product listings, forms,
+popups and promotional interfaces.
+Some screenshots may be related, but one continuous
+browsing session is not established.
+
+2. 20250918_140422032
+Images: 21 (16 train, 1 validation, 4 test)
+Assessment:
+Multiple shopping and app interfaces, including ZIGZAG
+promotional screens, settings and other workflows.
+Some related subgroups may exist. One continuous session
+is not established.
+
+3. 20250918_153829628
+Images: 26 (19 train, 4 validation, 3 test)
+Assessment:
+Several screenshots show ABLY shopping interfaces,
+product listings, product details and promotional states.
+Potential app-level relationships exist, but a shared
+browsing session is not established.
+
+4. 20250917_184801266
+Images: 4 (2 train, 1 validation, 1 test)
+Assessment:
+Shopping interfaces with some similar listing screens
+and promotional content. A continuous session is not
+established.
+
+Overall interpretation:
+All four capture identifiers occur across train,
+validation and test. Visual inspection found mixed pages
+and possible related app states, rather than proving that
+each identifier represents one browsing session.
+
+Risk:
+Potential capture-group or source-level contamination
+should be investigated before claiming independent
+evaluation or unseen-session generalization.
+
+Limitations:
+Visual similarity and filename identifiers do not prove
+shared browsing sessions, page sequences or data leakage.
+
+No original dataset images or labels were modified.

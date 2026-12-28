@@ -1,0 +1,55 @@
+Cross-Split Perceptual Similarity Review
+
+Method:
+Perceptual hashing (pHash) of all 1,962 images.
+Cross-split pairs with Hamming distance <= 5 were reported.
+
+Results:
+Seven cross-split candidate pairs were reproduced.
+
+1. Distance 2
+Train: -4_png.rf.f06426b2d4e52d96e12eb84a0057b7f0.jpg
+Valid: -2_png.rf.4840d093a391034bbd13a7576bc63c39.jpg
+Visual assessment: Both appear similar; further comparison needed.
+
+2. Distance 2
+Train: -9_png.rf.265ee07480db37653523c1a0629bfcb9.jpg
+Valid: -12_png.rf.f489fd1bc10a5f5b71e09fef9ab2a510.jpg
+Visual assessment: Similar countdown page with different remaining times.
+
+3. Distance 2
+Train: KakaoTalk_20250918_140419582_21_png.rf.fd370ec7e66c1c98ccd5049dc71b58eb.jpg
+Valid: KakaoTalk_20250918_140419582_22_png.rf.4b4a3e0f145a114fb7f814414d611fb9.jpg
+Visual assessment: Similar popup/interface with different option selections.
+
+4. Distance 4
+Train: -7_png.rf.a18590bd28f92d342b46f8f8c30e9aa6.jpg
+Valid: -4_png.rf.5227baeebd4edb51f4bab857e5560c18.jpg
+Visual assessment: Product page versus review page.
+
+5. Distance 4
+Train: coocha15_png.rf.e9d3c9c187f7dee0036493256a6ad866.jpg
+Test: coocha12_png.rf.db744a5d21a971589985fcb30b891c69.jpg
+Visual assessment: Different filters.
+
+6. Distance 4
+Train: shein6_png.rf.c516e2fc10c8e8d99f9df9ccbbe32a86.jpg
+Test: shein7_png.rf.1a645279e850576f5672b9038261fe0d.jpg
+Visual assessment: Different prices.
+
+7. Distance 4
+Valid: skyscanner18_png.rf.d1a5b2cbf3300be7ba5d01473e1030e4.jpg
+Test: skyscanner9_png.rf.58579a40a40904713c262ecb0dd54ee8.jpg
+Visual assessment: Different buildings, prices and ratings.
+
+Interpretation:
+Seven cross-split perceptual-similarity candidates were found.
+These are candidates, not confirmed duplicates.
+Similar interfaces or page states do not necessarily represent
+duplicate images or shared browsing sessions.
+
+Limitations:
+pHash similarity alone cannot establish dataset leakage.
+Visual similarity and capture provenance require separate review.
+
+No original images or labels were modified or deleted.

@@ -1,0 +1,23 @@
+Source-Family Split Review
+
+Method:
+Filename-prefix grouping after normalization.
+
+Findings:
+- Multiple recognizable source families occur across train, validation and test.
+- KakaoTalk: 44 train, 6 validation, 6 test.
+- Naver: 68 train, 6 validation, 15 test.
+- Kream: 40 train, 3 validation, 3 test.
+- 29CM: 4 train, 2 validation, 0 test.
+- Shein: 25 train, 1 validation, 2 test.
+- Skyscanner: 15 train, 2 validation, 3 test.
+- SSG: 20 train, 1 validation, 3 test.
+
+Interpretation:
+Potential source-level overlap exists across dataset splits.
+Filename prefixes are not definitive proof of shared browsing sessions.
+No images have been moved or deleted.
+
+Recommendation:
+Investigate source-level grouping before relying on the current test
+metrics as evidence of generalization to unseen websites.

@@ -1,0 +1,249 @@
+{
+  "environment": {
+    "chromium": "158.0.8127.107",
+    "python": "3.12.3",
+    "os": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39",
+    "cpu_count": 1,
+    "wall_seconds": 63
+  },
+  "yolo": {
+    "status": "weights_missing",
+    "detail": "No weights file at /mnt/user-data/outputs/dark-pattern-detector/ml/weights/best.pt. See docs/installation.md (ml/weights).",
+    "weights": "../ml/weights/best.pt",
+    "classes": [
+      "button",
+      "checkbox",
+      "input_field",
+      "popup",
+      "qr_code"
+    ]
+  },
+  "scenarios": [
+    {
+      "id": "normal-timer",
+      "analysis_id": 10,
+      "expected_category": "fake_urgency_timer",
+      "expected": "normal",
+      "category_verdict": "normal",
+      "overall": "normal",
+      "by_category": {
+        "fake_urgency_timer": "normal",
+        "misleading_discount": "normal"
+      },
+      "summary": "Normal: the observed patterns showed no flagged behaviour.",
+      "api_processing_ms": 15.9,
+      "api_roundtrip_ms": 24.5,
+      "payload_kb": 5.4,
+      "yolo_status": "weights_missing",
+      "page_errors": []
+    },
+    {
+      "id": "fake-reset-timer",
+      "analysis_id": 9,
+      "expected_category": "fake_urgency_timer",
+      "expected": "strong_evidence",
+      "category_verdict": "strong_evidence",
+      "overall": "strong_evidence",
+      "by_category": {
+        "fake_urgency_timer": "strong_evidence",
+        "misleading_discount": "normal"
+      },
+      "summary": "Strong evidence: Countdown timer / offer validity (strong evidence).",
+      "api_processing_ms": 13.2,
+      "api_roundtrip_ms": 22.6,
+      "payload_kb": 6.1,
+      "yolo_status": "weights_missing",
+      "page_errors": []
+    },
+    {
+      "id": "expired-persistent-offer",
+      "analysis_id": 8,
+      "expected_category": "fake_urgency_timer",
+      "expected": "suspicious",
+      "category_verdict": "suspicious",
+      "overall": "suspicious",
+      "by_category": {
+        "fake_urgency_timer": "suspicious",
+        "misleading_discount": "normal"
+      },
+      "summary": "Suspicious: Countdown timer / offer validity (suspicious).",
+      "api_processing_ms": 7.6,
+      "api_roundtrip_ms": 12.1,
+      "payload_kb": 4.1,
+      "yolo_status": "weights_missing",
+      "page_errors": []
+    },
+    {
+      "id": "hidden-charge",
+      "analysis_id": 3,
+      "expected_category": "hidden_cost",
+      "expected": "strong_evidence",
+      "category_verdict": "strong_evidence",
+      "overall": "strong_evidence",
+      "by_category": {
+        "hidden_cost": "strong_evidence"
+      },
+      "summary": "Strong evidence: Hidden costs (strong evidence).",
+      "api_processing_ms": 4.4,
+      "api_roundtrip_ms": 8.1,
+      "payload_kb": 1.2,
+      "yolo_status": "weights_missing",
+      "page_errors": []
+    },
+    {
+      "id": "preselected-addon",
+      "analysis_id": 2,
+      "expected_category": "cart_manipulation",
+      "expected": "suspicious",
+      "category_verdict": "suspicious",
+      "overall": "suspicious",
+      "by_category": {
+        "cart_manipulation": "suspicious"
+      },
+      "summary": "Suspicious: Cart / preselected options (suspicious).",
+      "api_processing_ms": 56.4,
+      "api_roundtrip_ms": 66.1,
+      "payload_kb": 0.5,
+      "yolo_status": "weights_missing",
+      "page_errors": []
+    },
+    {
+      "id": "misleading-subscription",
+      "analysis_id": 1,
+      "expected_category": "subscription_trap",
+      "expected": "strong_evidence",
+      "category_verdict": "strong_evidence",
+      "overall": "strong_evidence",
+      "by_category": {
+        "subscription_trap": "strong_evidence"
+      },
+      "summary": "Strong evidence: Subscription terms (strong evidence).",
+      "api_processing_ms": 35.7,
+      "api_roundtrip_ms": 48.5,
+      "payload_kb": 0.7,
+      "yolo_status": "weights_missing",
+      "page_errors": []
+    },
+    {
+      "id": "nagging-popup",
+      "analysis_id": 5,
+      "expected_category": "suspicious_popup",
+      "expected": "suspicious",
+      "category_verdict": "suspicious",
+      "overall": "suspicious",
+      "by_category": {
+        "suspicious_popup": "suspicious"
+      },
+      "summary": "Suspicious: Popup behaviour (suspicious).",
+      "api_processing_ms": 5.3,
+      "api_roundtrip_ms": 8.5,
+      "payload_kb": 0.6,
+      "yolo_status": "weights_missing",
+      "page_errors": []
+    },
+    {
+      "id": "control-subscription-clear",
+      "analysis_id": 4,
+      "expected_category": "subscription_trap",
+      "expected": "normal",
+      "category_verdict": "normal",
+      "overall": "normal",
+      "by_category": {
+        "subscription_trap": "normal"
+      },
+      "summary": "Normal: the observed patterns showed no flagged behaviour.",
+      "api_processing_ms": 4.0,
+      "api_roundtrip_ms": 6.7,
+      "payload_kb": 0.7,
+      "yolo_status": "weights_missing",
+      "page_errors": []
+    },
+    {
+      "id": "control-cart-clean",
+      "analysis_id": 6,
+      "expected_category": "cart_manipulation",
+      "expected": "normal",
+      "category_verdict": "normal",
+      "overall": "normal",
+      "by_category": {
+        "cart_manipulation": "normal"
+      },
+      "summary": "Normal: the observed patterns showed no flagged behaviour.",
+      "api_processing_ms": 3.7,
+      "api_roundtrip_ms": 6.5,
+      "payload_kb": 0.5,
+      "yolo_status": "weights_missing",
+      "page_errors": []
+    },
+    {
+      "id": "control-fee-disclosed",
+      "analysis_id": 7,
+      "expected_category": "hidden_cost",
+      "expected": "normal",
+      "category_verdict": "normal",
+      "overall": "normal",
+      "by_category": {
+        "hidden_cost": "normal"
+      },
+      "summary": "Normal: the observed patterns showed no flagged behaviour.",
+      "api_processing_ms": 4.3,
+      "api_roundtrip_ms": 9.0,
+      "payload_kb": 1.0,
+      "yolo_status": "weights_missing",
+      "page_errors": []
+    },
+    {
+      "id": "reload-restart-timer",
+      "analysis_id": 11,
+      "expected_category": "fake_urgency_timer",
+      "expected": "strong_evidence",
+      "category_verdict": "strong_evidence",
+      "overall": "strong_evidence",
+      "by_category": {
+        "fake_urgency_timer": "strong_evidence",
+        "misleading_discount": "normal"
+      },
+      "summary": "Strong evidence: Countdown timer / offer validity (strong evidence).",
+      "api_processing_ms": 7.1,
+      "api_roundtrip_ms": 10.2,
+      "payload_kb": 4.8,
+      "yolo_status": "weights_missing",
+      "page_errors": []
+    },
+    {
+      "id": "reload-persistent-timer",
+      "analysis_id": 12,
+      "expected_category": "fake_urgency_timer",
+      "expected": "normal",
+      "category_verdict": "normal",
+      "overall": "normal",
+      "by_category": {
+        "fake_urgency_timer": "normal",
+        "misleading_discount": "normal"
+      },
+      "summary": "Normal: the observed patterns showed no flagged behaviour.",
+      "api_processing_ms": 7.1,
+      "api_roundtrip_ms": 10.2,
+      "payload_kb": 4.8,
+      "yolo_status": "weights_missing",
+      "page_errors": []
+    }
+  ],
+  "metrics": {
+    "TP": 7,
+    "FP": 0,
+    "FN": 0,
+    "TN": 65,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "false_positive_rate": 0.0,
+    "exact_verdict_matches": "12/12",
+    "mismatches": []
+  },
+  "caveats": [
+    "Verification set: 12 hand-built demo pages whose expected verdicts come from the same documented rules; not an independent benchmark.",
+    "Extension content scripts ran in Chromium via a chrome.* shim; manifest/background/popup were not exercised.",
+    "YOLO metrics are NOT reported: no trained weights exist in this environment."
+  ]
+}

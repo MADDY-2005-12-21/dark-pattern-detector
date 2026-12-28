@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Dark Pattern Detector</title>
+  <link rel="stylesheet" href="../styles/theme.css" />
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <h1>Dark Pattern Detector</h1>
+    <span id="backend" class="pill">checking…</span>
+  </header>
+  <p class="note">Observes only. It never clicks, buys or changes your cart. Monitoring is off until you turn it on for this site.</p>
+
+  <section class="card">
+    <div class="row"><strong id="site">–</strong><span id="state" class="pill">off</span></div>
+    <div class="stats" id="stats"></div>
+    <div class="buttons">
+      <button id="toggle" class="primary">Start monitoring</button>
+      <button id="analyze" disabled>Analyze now</button>
+    </div>
+    <div class="buttons small"><button id="reset" class="ghost">Reset observations</button></div>
+    <p id="msg" class="msg"></p>
+  </section>
+
+  <section id="result" class="card hidden">
+    <div class="row"><strong>Result</strong><span id="verdict" class="pill"></span></div>
+    <p id="summary"></p>
+    <ul id="findings"></ul>
+    <p id="vis" class="muted"></p>
+    <div class="buttons small">
+      <a id="open" target="_blank" rel="noreferrer">Open full report</a>
+      <button id="wrong" class="ghost">Report wrong result</button>
+    </div>
+  </section>
+
+  <details class="card">
+    <summary>Settings</summary>
+    <label>Backend URL <input id="backendUrl" /></label>
+    <label>Dashboard URL <input id="dashboardUrl" /></label>
+    <button id="save" class="ghost">Save</button>
+  </details>
+  <footer>MADHAVAN AI&amp;DS</footer>
+  <script src="popup.js" type="module"></script>
+</body>
+</html>

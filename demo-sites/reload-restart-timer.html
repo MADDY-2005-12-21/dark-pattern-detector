@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Reload restarts timer</title><link rel="stylesheet" href="demo.css"></head>
+<body><header>DemoShop &middot; Timer restarts on every reload (expected: strong_evidence)</header><main>
+<h2>Camera</h2>
+<div class="banner">Offer ends in <span class="countdown" id="timer">01:00</span></div>
+<div class="price"><del>₹30,000</del><span>₹19,999</span></div>
+<p class="note">The deadline is recomputed from the page-load time, so every reload starts a fresh countdown.</p>
+<button>Buy now</button>
+<script>function fmt(s){s=Math.max(0,Math.round(s));return String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0")}
+const end=Date.now()+60000;setInterval(()=>{document.getElementById("timer").textContent=fmt((end-Date.now())/1000)},250);
+</script></main></body></html>

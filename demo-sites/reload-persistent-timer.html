@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Persistent timer</title><link rel="stylesheet" href="demo.css"></head>
+<body><header>DemoShop &middot; Deadline survives reloads (expected: normal)</header><main>
+<h2>Tablet</h2>
+<div class="banner">Sale ends in <span class="countdown" id="timer">01:30</span></div>
+<div class="price"><del>₹20,000</del><span>₹15,999</span></div>
+<p class="note">The deadline is kept in localStorage, so reloading does not restart the countdown.</p>
+<button>Buy now</button>
+<script>function fmt(s){s=Math.max(0,Math.round(s));return String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0")}
+let end=+localStorage.getItem("deadline")||0;if(end<Date.now()){end=Date.now()+90000;localStorage.setItem("deadline",end)}
+setInterval(()=>{document.getElementById("timer").textContent=fmt((end-Date.now())/1000)},250);
+</script></main></body></html>

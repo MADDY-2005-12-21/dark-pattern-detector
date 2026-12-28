@@ -1,0 +1,34 @@
+Source-Level Class Image Coverage
+
+Method:
+Count the number of images containing at least one annotation
+of each class, grouped by recognizable filename prefix.
+
+Source       Button  Checkbox  Input  Popup  QR
+KakaoTalk       83       29      11     31    1
+Naver           84       12      10     29    0
+Kream           46       21       0     30    0
+29CM             8        5       2      1    0
+Shein           27        6       2     12    0
+Skyscanner      20        2       1      2    0
+SSG             27       14      18     11    0
+
+Findings:
+1. SSG has the highest input-field image coverage among
+   these seven sources.
+2. KakaoTalk contains the only QR-code example, in one image.
+3. Naver has substantial button and popup coverage.
+4. Kream has no input-field examples.
+5. Skyscanner has limited coverage of several classes.
+
+Interpretation:
+A single source-held-out evaluation cannot provide meaningful
+coverage for all five classes using these sources.
+Per-class support must be reported for every held-out evaluation.
+
+Limitations:
+Filename-prefix grouping is heuristic.
+Counts represent images containing a class, not annotation totals.
+These seven sources are only a subset of the dataset.
+
+No original images or labels were modified.

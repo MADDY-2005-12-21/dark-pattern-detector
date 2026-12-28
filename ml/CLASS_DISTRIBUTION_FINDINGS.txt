@@ -1,0 +1,36 @@
+Class Distribution Review
+
+Train:
+- button: 20,955
+- checkbox: 2,291
+- input_field: 713
+- popup: 879
+- qr_code: 15
+
+Validation:
+- button: 2,349
+- checkbox: 348
+- input_field: 79
+- popup: 159
+- qr_code: 0
+
+Test:
+- button: 2,467
+- checkbox: 295
+- input_field: 67
+- popup: 184
+- qr_code: 2
+
+Findings:
+- Button annotations dominate the dataset.
+- Input fields have comparatively limited representation.
+- QR codes are severely underrepresented.
+- QR-code validation performance cannot be evaluated because
+  the validation split contains no QR-code annotations.
+- Two QR-code test annotations are insufficient for a reliable
+  class-specific performance claim.
+
+Recommendation:
+Do not claim reliable QR-code detection performance from this split.
+Investigate class representation before constructing a source-held-out
+evaluation split. Do not duplicate or synthetically inflate test samples.

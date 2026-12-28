@@ -1,0 +1,39 @@
+Capture Sequence and Filename Review
+
+Method:
+Manual inspection of original image filenames across train,
+validation and test splits, followed by capture-identifier counts.
+
+KakaoTalk capture identifier distribution:
+
+Capture ID                 Train   Valid   Test
+20250917_184713114             2       0       0
+20250917_184801266             2       1       1
+20250918_140419582            25       4       1
+20250918_140422032            16       1       4
+20250918_140450603             1       0       0
+20250918_153829628            19       4       3
+
+Findings:
+1. Six KakaoTalk capture identifiers were identified.
+2. Four of the six identifiers occur across train, validation
+   and test.
+3. Numbered Naver, Kream, Shein and SSG filenames also occur
+   across multiple splits.
+
+Interpretation:
+The distribution provides strong evidence of potential
+capture-sequence overlap across the existing dataset splits.
+If screenshots sharing an identifier belong to the same
+browsing session, page sequence or capture event, the current
+split may contain sequence-level leakage.
+
+Limitations:
+Filenames and identifier overlap alone do not prove that
+screenshots belong to the same browsing session or page.
+Visual and capture-context verification is still required.
+No images have been moved, deleted or modified.
+
+Recommendation:
+Investigate related captures and construct a group-held-out
+evaluation split if the relationships are confirmed.

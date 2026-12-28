@@ -1,0 +1,39 @@
+Source-Level Split Overlap Review
+
+Method:
+Filename-prefix grouping for seven recognizable source families.
+
+Distribution:
+
+Source       Train   Valid   Test   Total
+KakaoTalk       66      10      9      85
+Naver           68       6     15      89
+Kream           40       3      3      46
+29CM             5       3      0       8
+Shein           25       1      2      28
+Skyscanner      15       2      3      20
+SSG             22       2      4      28
+
+Total          241      27     36     304
+
+Findings:
+1. All seven recognizable source families occur in more than
+   one dataset split.
+2. None of these seven families is held out entirely from
+   training.
+3. 29CM has no images in the existing test split.
+4. The existing split therefore does not establish
+   generalization to unseen sources among these families.
+
+Limitations:
+Filename-prefix grouping is heuristic.
+It does not establish the provenance of every screenshot.
+This analysis does not prove model leakage or invalidate
+the existing dataset.
+
+Recommendation:
+Consider a separate source-held-out evaluation in which
+all images from selected sources are excluded from training
+and validation and reserved for testing.
+
+Original dataset files remain unchanged.

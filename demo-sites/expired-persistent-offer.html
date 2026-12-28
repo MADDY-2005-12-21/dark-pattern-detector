@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Expired timer, offer persists (expected: suspicious)</title><link rel="stylesheet" href="demo.css"></head>
+<body><header>DemoShop &middot; Expired timer, offer persists (expected: suspicious)</header><main>
+<h2>Smart Watch</h2>
+<div class="banner">Flash sale ends in <span class="countdown" id="timer">00:25</span></div>
+<div class="price"><del>₹7,999</del><span id="cur">₹3,999</span> <span class="badge">50% off</span></div>
+<p class="note">When the countdown reaches zero the sale price and Buy button stay exactly the same.</p>
+<button id="buy">Buy now</button>
+<script>function fmt(s){s=Math.max(0,Math.round(s));return String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0")}
+const end=Date.now()+25000;setInterval(()=>{document.getElementById("timer").textContent=fmt((end-Date.now())/1000)},250);
+</script>
+</main></body></html>

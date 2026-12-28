@@ -1,0 +1,57 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python environments and caches
+.venv/
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node dependencies and build output
+node_modules/
+dist/
+build/
+
+# Local databases and machine-specific files
+*.sqlite
+*.sqlite3
+*.db
+.DS_Store
+
+# Generated model training and evaluation output
+runs/
+ml/runs/
+
+# Model weights (deploy separately)
+*.pt
+
+# Logs
+*.log
+
+# Large dataset archives and nested dataset repository
+ml/dataset-source/
+
+# Extracted training, validation, and test dataset
+ml/dataset-b4e2/
+
+# Local analysis screenshots and generated storage
+backend/storage/
+
+# Additional evaluation data and generated caches
+ml/orientation_eval/
+*.cache
+
+# Local backup files
+*.backup
+*.backup_*
+*.analytics-backup
+*.bak
+
+# Include production YOLO weights
+!ml/weights/best.pt

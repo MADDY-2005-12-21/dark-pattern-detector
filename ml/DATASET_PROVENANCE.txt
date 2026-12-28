@@ -1,0 +1,5 @@
+Dataset: B4E2_DarkPatterns_Dataset.v2i.yolov12.zip
+SHA-256: 853e8abfc6a824c47c4b4bd838b44cfb08a93cc923b1f0eca5d4f964552d89d0
+Archive images: 1,962
+Paper screenshots: 4,066
+Verification status: Dataset equivalence not confirmed; GitHub issue #2 opened.
